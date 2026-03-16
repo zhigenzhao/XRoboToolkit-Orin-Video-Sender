@@ -81,7 +81,7 @@
     - name: "visibleRatio"
       type: "float"
       description: "Visible ratio for the shader"
-      value: 0.0
+      value: 0.46747
     - name: "contentRatio"
       type: "float"
       description: "Content ratio for the shader"

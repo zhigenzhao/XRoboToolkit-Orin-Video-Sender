@@ -74,6 +74,43 @@
       description: "Bitrate of the video stream in bps"
       value: 4000000
 
+- name: "D435I"
+  camera: "D435I"
+  description: "Intel RealSense D435i via ZMQ Stream"
+  properties:
+    - name: "visibleRatio"
+      type: "float"
+      description: "Visible ratio for the shader"
+      value: 0.0
+    - name: "contentRatio"
+      type: "float"
+      description: "Content ratio for the shader"
+      value: 0.5
+    - name: "heightCompressionFactor"
+      type: "float"
+      description: "Height compression factor for the shader"
+      value: 1.766667
+    - name: "RawImageRectSize"
+      type: "string"
+      description: "Size of the RawImage rectangle for the stereo view"
+      value: "424x240"
+    - name: "CamWidth"
+      type: "int"
+      description: "Camera width for the video stream"
+      value: 424
+    - name: "CamHeight"
+      type: "int"
+      description: "Camera height for the video stream"
+      value: 240
+    - name: "CamFPS"
+      type: "int"
+      description: "Frame rate of the video stream in FPS"
+      value: 60
+    - name: "CamBitrate"
+      type: "int"
+      description: "Bitrate of the video stream in bps"
+      value: 1000000
+
 - name: "PICO4U"
   camera: "VR"
   description: "PICO4U Video Stream Source"

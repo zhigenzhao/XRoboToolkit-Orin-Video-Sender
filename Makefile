@@ -1,6 +1,6 @@
 ###############################################################################
 #
-# Makefile for OrinVideoSender (WebCam only)
+# Makefile for OrinVideoSender (D435i ZMQ)
 # By lyu20@gmu.edu
 #
 ###############################################################################
@@ -8,19 +8,19 @@
 CXX = g++
 APP := OrinVideoSender
 
-SRCS := main_web_gst.cpp
+SRCS := main_d435_zmq.cpp
 OBJS := $(SRCS:.cpp=.o)
 
 # Include paths
 CPPFLAGS := -std=c++11 \
-	$(shell pkg-config --cflags gstreamer-1.0 gstreamer-app-1.0 glib-2.0)
+	$(shell pkg-config --cflags gstreamer-1.0 gstreamer-app-1.0 glib-2.0 opencv4 libzmq)
 
 # Compiler flags
 CXXFLAGS := -Wall -Wextra -O2 -g
 
 # Libraries
 LDFLAGS := \
-	$(shell pkg-config --libs gstreamer-1.0 gstreamer-app-1.0 glib-2.0) \
+	$(shell pkg-config --libs gstreamer-1.0 gstreamer-app-1.0 glib-2.0 opencv4 libzmq) \
 	-lpthread
 
 all: $(APP)
